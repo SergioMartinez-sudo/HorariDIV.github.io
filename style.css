@@ -1,0 +1,68 @@
+.Horari{
+    display: grid;
+    grid-template-columns: 100px repeat(5, 1fr);
+    border: 1px solid black;
+    text-align: center;
+
+}
+
+.table{
+    border: 1px solid black;
+    padding: 25px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+
+.Style{
+    font-weight: bold;
+    background-color: beige;
+}
+
+.Seguretat{
+    background-color: aqua;
+}
+
+.Programacio{
+    background-color: rgb(58, 135, 202);
+}
+
+.Web{
+    background-color: rgb(148, 221, 30);
+
+}
+
+.Xarxes{
+    background-color: burlywood;
+}
+
+.SOX{
+    background-color: blue;
+}
+
+.IPO{
+    background-color: orange;
+}
+
+.Sostenibilitat{
+    background-color: brown;
+}
+
+.Projecte{
+    background-color: red;
+}
+.rowspan2{
+    grid-row: span 2;
+}
+
+.rowspan3{
+    grid-row: span 3;
+}
+.colspan5{
+    grid-column: span 5;
+}
+
+.PATI{
+    background-color: pink;
+}
